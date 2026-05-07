@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snap Card 개인정보 처리방침</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #e5e5e5;
+      --bg: #ffffff;
+      --accent: #2c5282;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 8px;
+      letter-spacing: -0.3px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 40px 0 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      letter-spacing: -0.2px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .meta strong { color: var(--text); }
+    p { margin: 12px 0; }
+    ul, ol { padding-left: 22px; }
+    li { margin: 6px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f7f7f7;
+      font-weight: 600;
+    }
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .lang-switch a { margin-left: 8px; }
+    @media (max-width: 600px) {
+      body { padding: 20px 16px 48px; font-size: 15px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+      table { font-size: 13.5px; }
+      th, td { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-switch">
+    <a href="#ko">한국어</a> |
+    <a href="#en">English</a>
+  </div>
+
+  <article id="ko">
+    <h1>Snap Card 개인정보 처리방침</h1>
+    <p class="meta">
+      <strong>서비스명:</strong> Snap Card<br>
+      <strong>시행일:</strong> 2026-04-07<br>
+      <strong>최종 수정일:</strong> 2026-05-06
+    </p>
+
+    <p>
+      Snap Card(이하 "본 앱")는 이용자의 개인정보를 소중하게 생각하며,
+      「개인정보 보호법」 등 관련 법령을 준수하기 위하여 노력하고 있습니다.
+      본 개인정보 처리방침은 본 앱이 어떤 정보를 수집하고, 어떻게 이용하며,
+      어떻게 보호하는지를 안내합니다.
+    </p>
+
+    <h2>1. 수집하는 개인정보 항목</h2>
+    <p>
+      본 앱은 사용자가 직접 입력한 개인정보(이름, 이메일, 전화번호 등)를
+      <strong>일절 수집하지 않습니다</strong>. 또한 본 앱의 모든 기능(사진 촬영,
+      사물 인식, 플래시카드 생성, 학습 진도)은 <strong>사용자의 기기 내부에서만
+      처리</strong>되며 외부 서버로 전송되지 않습니다.
+    </p>
+    <p>
+      다만, 광고 서비스 운영을 위해 광고 SDK를 통해 다음 정보가 자동으로
+      수집·이용될 수 있습니다.
+    </p>
+    <table>
+      <thead>
+        <tr><th>구분</th><th>항목</th><th>수집 주체</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>광고 식별자</td><td>IDFA(iOS) / Advertising ID(Android)</td><td>Google AdMob</td></tr>
+        <tr><td>네트워크 정보</td><td>IP 주소, 통신사, 대략적 위치(국가/도시 수준)</td><td>Google AdMob</td></tr>
+        <tr><td>기기 정보</td><td>기기 모델, OS 버전, 언어 설정, 화면 크기</td><td>Google AdMob</td></tr>
+        <tr><td>광고 사용 정보</td><td>광고 노출/클릭 이벤트, 빈도 제한 데이터</td><td>Google AdMob</td></tr>
+      </tbody>
+    </table>
+    <p>
+      본 앱은 위 정보에 직접 접근하지 않으며, Google AdMob SDK가 자체적으로
+      수집·처리합니다.
+    </p>
+
+    <h2>2. 카메라·마이크 권한 사용 안내</h2>
+    <p>
+      본 앱은 다음 목적으로 기기 권한을 요청합니다. 권한을 통해 수집된 데이터는
+      <strong>기기 외부로 전송되지 않습니다</strong>.
+    </p>
+    <table>
+      <thead>
+        <tr><th>권한</th><th>사용 목적</th><th>외부 전송</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>카메라</td><td>사물 촬영 후 플래시카드 생성</td><td>없음</td></tr>
+        <tr><td>마이크</td><td>학습 시 발음 인식(STT)</td><td>없음 (기기 내 처리)</td></tr>
+        <tr><td>사진 라이브러리</td><td>촬영 이미지 저장</td><td>없음</td></tr>
+        <tr><td>음성 인식</td><td>학습 시 발음 평가</td><td>없음 (기기 내 처리)</td></tr>
+      </tbody>
+    </table>
+    <p>
+      촬영된 사진과 생성된 플래시카드는 사용자의 기기 내 로컬 데이터베이스에만
+      저장되며, 앱 삭제 시 모두 함께 삭제됩니다.
+    </p>
+
+    <h2>3. 개인정보의 이용 목적</h2>
+    <ol>
+      <li><strong>광고 서비스 제공</strong> — Google AdMob을 통한 배너 및 네이티브 광고 송출, 광고 빈도 제한, 부정 클릭 방지</li>
+      <li><strong>서비스 안정성 유지</strong> — 광고 SDK의 정상 동작 보장</li>
+    </ol>
+
+    <h2>4. 개인정보의 제3자 제공</h2>
+    <p>
+      본 앱은 사용자의 개인정보를 제3자에게 제공하지 않습니다. 다만 광고 서비스
+      운영을 위해 다음과 같이 광고 식별자 등이 광고 SDK 사업자에게 자동
+      전송됩니다.
+    </p>
+    <table>
+      <thead>
+        <tr><th>제공받는 자</th><th>제공 항목</th><th>이용 목적</th><th>정책 링크</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google LLC (AdMob)</td>
+          <td>광고 식별자, IP, 기기 정보, 광고 사용 정보</td>
+          <td>광고 송출 및 측정</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. 개인정보의 보관 및 파기</h2>
+    <p>
+      본 앱은 사용자의 개인정보를 직접 저장하지 않습니다. 광고 SDK가 수집한
+      정보의 보관 및 파기는 해당 사업자(Google AdMob)의 정책에 따릅니다.
+    </p>
+    <p>기기 내부에 저장되는 데이터(카드, 사진, 학습 기록, 설정)는 다음과 같이 관리됩니다.</p>
+    <ul>
+      <li><strong>저장 위치:</strong> 사용자의 기기 내부 (앱 전용 저장소)</li>
+      <li><strong>보관 기간:</strong> 사용자가 직접 삭제하거나 앱을 삭제할 때까지</li>
+      <li><strong>파기 방법:</strong> 설정 화면의 "데이터 초기화" 또는 앱 삭제</li>
+    </ul>
+
+    <h2>6. 이용자의 권리</h2>
+    <ol>
+      <li>
+        <strong>광고 식별자 재설정 또는 추적 거부</strong>
+        <ul>
+          <li><strong>iOS:</strong> 설정 → 개인정보 보호 및 보안 → 추적 → 앱이 추적 요청 허용 끄기</li>
+          <li><strong>Android:</strong> 설정 → Google → 광고 → 광고 ID 삭제 / 맞춤 광고 옵트아웃</li>
+        </ul>
+      </li>
+      <li>
+        <strong>앱 데이터 삭제</strong>
+        <ul>
+          <li>본 앱의 설정 화면 → "데이터 초기화"</li>
+          <li>또는 기기에서 본 앱 자체를 삭제</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>7. 만 14세 미만 아동의 개인정보</h2>
+    <p>
+      본 앱은 만 14세 미만 아동을 대상으로 하지 않습니다. 만 14세 미만 아동이
+      본 앱을 이용하는 경우, 보호자의 지도하에 사용하시기 바랍니다.
+    </p>
+
+    <h2>8. 개인정보의 안전성 확보 조치</h2>
+    <p>
+      본 앱은 사용자가 입력한 개인정보를 직접 수집·저장하지 않으므로 별도의
+      서버 측 보안 조치는 적용되지 않습니다. 광고 SDK를 통한 정보 처리는 해당
+      사업자의 보안 정책을 따릅니다.
+    </p>
+    <p>기기 내 저장 데이터는 OS의 앱 샌드박스 보안 모델에 의해 보호됩니다.</p>
+
+    <h2>9. 개인정보 처리방침의 변경</h2>
+    <p>
+      본 개인정보 처리방침은 법령 또는 서비스 변경 사항을 반영하기 위하여
+      수정될 수 있습니다. 변경 시 본 페이지 상단의 시행일을 갱신하며, 중요한
+      변경 사항은 앱 내 공지사항을 통해 안내합니다.
+    </p>
+
+    <h2>10. 문의처</h2>
+    <p>본 개인정보 처리방침에 대한 문의 또는 의견은 아래로 연락 주시기 바랍니다.</p>
+    <ul>
+      <li><strong>이메일:</strong> <a href="mailto:master@kuuu.co.kr">master@kuuu.co.kr</a></li>
+    </ul>
+
+    <p class="footer"><strong>부칙</strong> · 본 개인정보 처리방침은 2026-04-07부터 적용됩니다.</p>
+  </article>
+
+  <article id="en" style="margin-top: 64px;">
+    <h1>Snap Card Privacy Policy</h1>
+    <p class="meta">
+      <strong>Service:</strong> Snap Card<br>
+      <strong>Effective Date:</strong> 2026-04-07<br>
+      <strong>Last Updated:</strong> 2026-05-06
+    </p>
+
+    <p>
+      Snap Card ("the App") values your privacy and complies with applicable
+      data protection laws. This Privacy Policy explains what information the
+      App collects, how it is used, and how it is protected.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      The App does <strong>not collect any personal information</strong> (such as
+      name, email, or phone number) that you input directly. All core features
+      (camera capture, object recognition, flashcard generation, learning
+      progress) are processed <strong>entirely on your device</strong> and are
+      not transmitted to any external server.
+    </p>
+    <p>
+      However, our advertising SDK may automatically collect the following
+      information to deliver and measure ads:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Items</th><th>Collected By</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Advertising ID</td><td>IDFA (iOS) / Advertising ID (Android)</td><td>Google AdMob</td></tr>
+        <tr><td>Network Info</td><td>IP address, carrier, approximate location (country/city level)</td><td>Google AdMob</td></tr>
+        <tr><td>Device Info</td><td>Device model, OS version, language, screen size</td><td>Google AdMob</td></tr>
+        <tr><td>Ad Usage</td><td>Ad impression/click events, frequency cap data</td><td>Google AdMob</td></tr>
+      </tbody>
+    </table>
+    <p>The App itself does not access this data; it is collected directly by the Google AdMob SDK.</p>
+
+    <h2>2. Camera and Microphone Permissions</h2>
+    <p>The App requests the following device permissions. Data collected through these permissions is <strong>not transmitted off-device</strong>.</p>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Purpose</th><th>External Transmission</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Camera</td><td>Capture objects to generate flashcards</td><td>None</td></tr>
+        <tr><td>Microphone</td><td>Speech recognition (STT) for pronunciation</td><td>None (on-device)</td></tr>
+        <tr><td>Photo Library</td><td>Saving captured images</td><td>None</td></tr>
+        <tr><td>Speech Recognition</td><td>Pronunciation evaluation during learning</td><td>None (on-device)</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Captured photos and generated flashcards are stored only in the local
+      database on your device, and are deleted when you uninstall the App.
+    </p>
+
+    <h2>3. Purpose of Use</h2>
+    <ol>
+      <li><strong>Advertising</strong> — Banner and native ads via Google AdMob, frequency capping, fraud prevention</li>
+      <li><strong>Service Stability</strong> — Ensuring proper operation of the advertising SDK</li>
+    </ol>
+
+    <h2>4. Sharing with Third Parties</h2>
+    <p>
+      The App does not share personal information with third parties. However,
+      advertising identifiers and related data are automatically transmitted to
+      the advertising SDK provider listed below.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Recipient</th><th>Items Shared</th><th>Purpose</th><th>Policy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google LLC (AdMob)</td>
+          <td>Advertising ID, IP, device info, ad usage</td>
+          <td>Ad delivery and measurement</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Retention and Deletion</h2>
+    <p>
+      The App does not store personal information directly. Retention and
+      deletion of data collected by advertising SDKs follows the policy of the
+      respective provider (Google AdMob).
+    </p>
+    <p>Data stored on your device (cards, photos, learning history, settings):</p>
+    <ul>
+      <li><strong>Storage Location:</strong> On-device app sandbox</li>
+      <li><strong>Retention Period:</strong> Until you delete it or uninstall the App</li>
+      <li><strong>Deletion Method:</strong> "Reset Data" in settings, or uninstall the App</li>
+    </ul>
+
+    <h2>6. Your Rights</h2>
+    <ol>
+      <li>
+        <strong>Reset Advertising ID or Opt Out</strong>
+        <ul>
+          <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking → Disable "Allow Apps to Request to Track"</li>
+          <li><strong>Android:</strong> Settings → Google → Ads → Delete Advertising ID / Opt out of Ads Personalization</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Delete App Data</strong>
+        <ul>
+          <li>App Settings → "Reset Data"</li>
+          <li>Uninstall the App from your device</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      The App is not directed at children under 14 years of age. If a child
+      under 14 uses the App, parental supervision is recommended.
+    </p>
+
+    <h2>8. Security Measures</h2>
+    <p>
+      Because the App does not directly collect or store personal information,
+      no server-side security measures apply. Advertising SDK data processing
+      follows the security policies of the respective providers. On-device data
+      is protected by the OS app sandbox.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      This Privacy Policy may be updated to reflect legal or service changes.
+      The effective date at the top will be updated, and material changes will
+      be announced within the App.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>For questions or feedback regarding this Privacy Policy, contact:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:master@kuuu.co.kr">master@kuuu.co.kr</a></li>
+    </ul>
+
+    <p class="footer">This Privacy Policy is effective from 2026-04-07.</p>
+  </article>
+</body>
+</html>
